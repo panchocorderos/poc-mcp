@@ -2,6 +2,10 @@
 
 Proyecto de prueba de concepto (POC) para un servidor MCP (Model Context Protocol) usando TypeScript y el SDK oficial.
 
+<a href="https://glama.ai/mcp/servers/@panchocorderos/poc-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@panchocorderos/poc-mcp/badge" alt="Weather Server MCP server" />
+</a>
+
 ## Descripción
 
 Este proyecto implementa un servidor MCP sencillo que expone una herramienta para obtener el clima actual de una ciudad utilizando la API de Open-Meteo. El servidor se comunica a través de stdin/stdout, lo que lo hace ideal para integraciones o pruebas automatizadas.
